@@ -8,6 +8,17 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+## [1.6.2] - 2026-12-11
+
+### Changed
+
+- Uses design system 1.128.0.
+
+### Fixed
+
+- Static RUM drops CSP violation reports from injected policies.
+- Printing a page always uses the light colour scheme.
+
 ### Removed
 
 - Phone-width site index browser test and its Chromium step
