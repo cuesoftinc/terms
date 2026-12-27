@@ -1,6 +1,6 @@
 # Cueprise™ Terms
 
-**Effective date: 22 November 2026**
+**Effective date: 27 December 2026**
 
 These terms cover **Cueprise™** in both the places you meet it: the website
 at **cueprise.cuesoft.io**, where you can read about the product and ask for
@@ -182,12 +182,19 @@ Everything from here governs a licensed deployment rather than the website.
 ### Integrations
 
 A Licensee can connect third-party services, such as QuickBooks, Airtable,
-Google Ads, Meta and Microsoft sign-in, as the
+Google Ads, Meta, TikTok and Microsoft sign-in, as the
 [Cueprise™ Privacy Notice](https://privacy.cuesoft.io/cueprise/#integrations)
 lists. The Licensee chooses whether to connect each one and what it shares.
 Each provider acts under its own terms, and Cuesoft is not responsible for
 a provider’s service, its outages or what it does with the data it
 receives.
+
+**TikTok.** By publishing to TikTok through Cueprise™, the Licensee and its
+users agree to TikTok's
+[Music Usage Confirmation](https://www.tiktok.com/legal/page/global/music-usage-confirmation/en)
+and, for branded content, its
+[Branded Content Policy](https://www.tiktok.com/legal/page/global/bc-policy/en),
+as the posting page shows when TikTok is connected by signing in.
 
 ### The platform
 

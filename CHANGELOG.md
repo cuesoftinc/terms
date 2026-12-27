@@ -8,6 +8,10 @@ Releases before 1.1.0 predate this file.
 
 ## [Unreleased]
 
+### Added
+
+- Cueprise terms cover publishing to TikTok; effective 27 December 2026.
+
 ## [1.6.5] - 2026-12-17
 
 ### Changed
