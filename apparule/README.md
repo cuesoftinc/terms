@@ -98,8 +98,8 @@ the measurements attached to an order are the ones you approved.
    open a dispute before delivery is confirmed, and our support team then
    releases the payout or refunds the customer. If the designer has not
    started within 14 days of payment, the customer is refunded
-   automatically. A paid order that is cancelled is refunded in full.
-   When we settle a dispute, the refund may be all or part of the price.
+   automatically. A paid order that is cancelled is refunded in full. We
+   refund the full amount only. We do not give partial refunds.
 7. We do not endorse any designer or any outfit, and we do not check the
    quality of what a designer makes.
 
@@ -120,9 +120,8 @@ the measurements attached to an order are the ones you approved.
    is confirmed. A dispute freezes the payout until our support team
    resolves it, either releasing the payout to the designer or refunding
    the customer.
-6. **Refunds** are started within **1 business day** of the decision, and
-   Cuesoft bears the payment provider’s refund fee. When we settle a dispute,
-   the refund may be all or part of the price.
+6. **Refunds** are of the full amount, started within **1 business day**
+   of the decision, and Cuesoft bears the payment provider’s refund fee.
    How long the money takes to reach you depends on your bank.
 7. **Keep payments on Apparule.** Do not share payment links or ask to be
    paid outside an order: payments made outside Apparule are not covered
