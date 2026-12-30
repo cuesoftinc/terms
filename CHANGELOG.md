@@ -12,6 +12,13 @@ Releases before 1.1.0 predate this file.
 
 - Cueprise terms cover publishing to TikTok; effective 27 December 2026.
 
+### Changed
+
+- Payment wording updated on the front page and the EU and UK page.
+- Apparule sign-in wording updated.
+- Upstat terms carry the data processing agreement.
+- Cuelearn voice wording updated; effective 30 December 2026.
+
 ## [1.6.5] - 2026-12-17
 
 ### Changed

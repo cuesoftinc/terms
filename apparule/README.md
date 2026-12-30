@@ -1,6 +1,6 @@
 # Apparule Terms
 
-**Effective date: 22 November 2026**
+**Effective date: 30 December 2026**
 
 These terms cover **Apparule**, the web app at **apparule.cuesoft.io** and
 the Apparule mobile app, where you capture your body measurements, keep
@@ -29,9 +29,10 @@ data is set out in the
 
 ## Your Account
 
-1. You sign in with Google. You are responsible for what happens on your
-   account; tell us at [hello@cuesoft.io](mailto:hello@cuesoft.io) if you
-   think someone else is using it.
+1. You sign in with Google, Apple or a code we email you. You are
+   responsible for what happens on your account; tell us at
+   [hello@cuesoft.io](mailto:hello@cuesoft.io) if you think someone else is
+   using it.
 2. You can use Apparule from the age of **13**. If you are under 18, you
    may use it only with a parent’s or guardian’s agreement, and they
    accept these terms on your behalf.
@@ -40,8 +41,8 @@ data is set out in the
 4. Give true details and keep them current. Choose a username that does not
    impersonate another person or mislead. An account is for one person: do not
    share it or sell it.
-5. Signing in with Google is under Google’s own terms. Keep your Google
-   account secure, because anyone who can sign in to it can sign in to your
+5. Signing in with Google or Apple is under that company’s own terms. Keep
+   that account or mailbox secure: anyone who can use it can sign in to your
    Apparule account.
 6. A parent or guardian who agrees to these terms for a person under 18 is
    responsible for that person’s use of Apparule, including the orders they
@@ -179,9 +180,9 @@ competing service.
 
 ## Third-Party Services
 
-Apparule relies on Google (sign-in), Paystack (payments), Brevo (email) and
-Google’s Firebase Cloud Messaging (push notifications), and its servers run on
-other providers: see
+Apparule relies on Google and Apple (sign-in), Paystack (payments), Brevo
+(email) and Google’s Firebase Cloud Messaging (push notifications), and its
+servers run on other providers: see
 [processors and platforms](https://privacy.cuesoft.io/handling/processors/).
 Those services run under their own terms. We do not control them and do not
 promise that they will be available, and a link to one is not an endorsement.
