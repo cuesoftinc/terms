@@ -1,6 +1,6 @@
 # Upstat Terms
 
-**Effective date: 22 November 2026**
+**Effective date: 30 December 2026**
 
 These terms cover **Upstat** at **upstat.cuesoft.io**, which checks
 whether your sites and services are up, alerts you when they are not,
@@ -86,14 +86,26 @@ with data is set out in the
    [privacy policy](https://privacy.cuesoft.io/handling/processors/),
    protects the data as its
    [security page](https://privacy.cuesoft.io/handling/security/)
-   describes, tells you without undue delay of a breach affecting it, and
-   deletes your events when you delete your account.
-5. Cuesoft processes visitor events only on your instructions, which are these
-   terms and the way you set Upstat up, and not for its own purposes. Every
-   Upstat customer accepts the same standard data processing agreement, which
-   Cuesoft publishes and which forms part of these terms. Questions about it
-   go to [hello@cuesoft.io](mailto:hello@cuesoft.io).
-   <!-- TODO(owner): publish the standard Upstat data processing agreement and link it here -->
+   describes, and tells you without undue delay of a breach affecting it.
+5. This item is the data processing agreement between you and Cuesoft. We
+   process visitor events about the visitors to your sites, which may hold
+   page addresses, device and country details and the fields you add, for as
+   long as your account is open, only to provide Upstat, and only on your
+   documented instructions: these terms and the way you set Upstat up. We keep
+   the people who can reach the events under a duty of confidence and use
+   appropriate technical and organisational measures. You authorise the
+   providers on
+   [our providers page](https://privacy.cuesoft.io/handling/processors/). We bind them to
+   protect the events in the same way, answer to you for their work, and tell
+   you before we add or replace one, so that you can object. We help you,
+   where reasonable, to answer your visitors' requests and to meet your own
+   security, breach and assessment duties. When your account ends we delete
+   the events or let them expire, or give you a copy first if you ask. We give
+   you the information you need to show that this is done, and allow an audit
+   the law gives you, at your cost. We tell you if we think an instruction
+   breaks the law. Where events leave the country they come from, we use a
+   transfer method the law accepts. Questions about it go to
+   [hello@cuesoft.io](mailto:hello@cuesoft.io).
 6. You are responsible for lawful visitor measurement on your own sites,
    including any notice and consent your law requires, and for not using
    Upstat to track visitors across sites.
