@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective date: 22 November 2026**
+**Effective date: 30 December 2026**
 
 These Terms of Service ("Terms") govern your access to and use of the
 websites and programmes operated by **Cuesoft Inc.** (a Delaware
@@ -18,7 +18,7 @@ contractor agreement, an engagement proposal or a licence), that agreement
 governs its subject matter and prevails over these Terms wherever they
 differ.
 
-**Payment is taken only for CueTA™ enrolment and CueHIRE™ invoices, through your Cuesoft account, and for Apparule orders, on Paystack’s checkout.**
+**When you pay us by card, you pay through our payment provider, Paystack or Stripe. Card details are typed only in the provider’s own window or page.**
 The Websites otherwise carry no checkout and request no card details. When you
 enrol in a CueTA™ course, you pay by card, by the month, using a card saved on
 your Cuesoft account at account.cuesoft.io. Cuesoft’s websites do not store your card

@@ -1,6 +1,6 @@
 # Apparule Terms
 
-**Effective date: 22 November 2026**
+**Effective date: 30 December 2026**
 
 These terms cover **Apparule**, the web app at **apparule.cuesoft.io** and
 the Apparule mobile app, where you capture your body measurements, keep
@@ -29,9 +29,10 @@ data is set out in the
 
 ## Your Account
 
-1. You sign in with Google. You are responsible for what happens on your
-   account; tell us at [hello@cuesoft.io](mailto:hello@cuesoft.io) if you
-   think someone else is using it.
+1. You sign in with Google, Apple or a code we email you. You are
+   responsible for what happens on your account; tell us at
+   [hello@cuesoft.io](mailto:hello@cuesoft.io) if you think someone else is
+   using it.
 2. You can use Apparule from the age of **13**. If you are under 18, you
    may use it only with a parent’s or guardian’s agreement, and they
    accept these terms on your behalf.
@@ -40,8 +41,8 @@ data is set out in the
 4. Give true details and keep them current. Choose a username that does not
    impersonate another person or mislead. An account is for one person: do not
    share it or sell it.
-5. Signing in with Google is under Google’s own terms. Keep your Google
-   account secure, because anyone who can sign in to it can sign in to your
+5. Signing in with Google or Apple is under that company’s own terms. Keep
+   that account or mailbox secure: anyone who can use it can sign in to your
    Apparule account.
 6. A parent or guardian who agrees to these terms for a person under 18 is
    responsible for that person’s use of Apparule, including the orders they
@@ -97,8 +98,8 @@ the measurements attached to an order are the ones you approved.
    open a dispute before delivery is confirmed, and our support team then
    releases the payout or refunds the customer. If the designer has not
    started within 14 days of payment, the customer is refunded
-   automatically. A paid order that is cancelled is refunded in full. We
-   refund the full amount only. We do not give partial refunds.
+   automatically. A paid order that is cancelled is refunded in full.
+   When we settle a dispute, the refund may be all or part of the price.
 7. We do not endorse any designer or any outfit, and we do not check the
    quality of what a designer makes.
 
@@ -119,8 +120,9 @@ the measurements attached to an order are the ones you approved.
    is confirmed. A dispute freezes the payout until our support team
    resolves it, either releasing the payout to the designer or refunding
    the customer.
-6. **Refunds** are of the full amount, started within **1 business day**
-   of the decision, and Cuesoft bears the payment provider’s refund fee.
+6. **Refunds** are started within **1 business day** of the decision, and
+   Cuesoft bears the payment provider’s refund fee. When we settle a dispute,
+   the refund may be all or part of the price.
    How long the money takes to reach you depends on your bank.
 7. **Keep payments on Apparule.** Do not share payment links or ask to be
    paid outside an order: payments made outside Apparule are not covered
@@ -179,9 +181,9 @@ competing service.
 
 ## Third-Party Services
 
-Apparule relies on Google (sign-in), Paystack (payments), Brevo (email) and
-Google’s Firebase Cloud Messaging (push notifications), and its servers run on
-other providers: see
+Apparule relies on Google and Apple (sign-in), Paystack (payments), Brevo
+(email) and Google’s Firebase Cloud Messaging (push notifications), and its
+servers run on other providers: see
 [processors and platforms](https://privacy.cuesoft.io/handling/processors/).
 Those services run under their own terms. We do not control them and do not
 promise that they will be available, and a link to one is not an endorsement.

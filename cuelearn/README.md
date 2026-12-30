@@ -1,6 +1,6 @@
 # Cuelearn™ Terms
 
-**Effective date: 22 November 2026**
+**Effective date: 30 December 2026**
 
 These terms cover **Cuelearn™** in both the places you meet it: the website
 at **cuelearn.cuesoft.io**, where you can read about the product and ask for
@@ -163,11 +163,9 @@ Everything from here governs the platform rather than the website.
    their right to use any material in it that belongs to someone else.
 2. Cuesoft does not review, approve or endorse what an Institution teaches,
    and is not the author of it.
-3. **A Teacher's voice.** A lesson can be read by a ready-made AI voice or by
-   a Teacher's own cloned voice. A cloned voice is made only with that
-   Teacher's explicit consent, and it is deleted when the Teacher withdraws
-   that consent. No one may upload a recording of, or clone, another
-   person's voice.
+3. **A Teacher's voice.** A lesson can be read aloud in a ready-made AI voice, or
+   the Teacher can record it. No one may upload a recording of another
+   person's voice without that person's permission.
 4. An Institution may set where a Learner who does not study a course can
    enrol in it. That enrolment, and any fee for it, is between the Learner
    and the Institution, under the Institution's own terms.
