@@ -11,6 +11,7 @@ Releases before 1.1.0 predate this file.
 ### Added
 
 - Cueprise terms cover publishing to TikTok; effective 27 December 2026.
+- MinePro is named on the front page; effective 1 January 2027.
 
 ### Changed
 
