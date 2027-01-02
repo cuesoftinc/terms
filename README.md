@@ -1,6 +1,6 @@
 # Terms of Service
 
-**Effective date: 1 January 2027**
+**Effective date: 2 January 2027**
 
 These Terms of Service ("Terms") govern your access to and use of the
 websites and programmes operated by **Cuesoft Inc.** (a Delaware
@@ -59,8 +59,8 @@ a point decides it:
    [Cuelearn™](cuelearn/), [Apparule](apparule/), [Expendit](expendit/) and
    [Upstat](upstat/) terms and the [Divisions](divisions/cuehire/) pages
    prevail over the rest of these Terms for their own subject.
-   **MinePro™** is used under your company’s agreement with MinePro Energy
-   Inc., a joint venture of Cuesoft, and these Terms. Cuesoft runs the
+   **MinePro™** is used under your company’s agreement with MinePro and
+   Energy Ltd, our joint venture partner, and these Terms. Cuesoft runs the
    software. Filing dates, fees and what AI reads from a paper are aids: check
    them with the Mining Cadastre Office before you rely on them. MinePro™ is
    not the Mining Cadastre Office.
@@ -139,18 +139,18 @@ names the other.
 
 ## How these Terms are organised
 
-| Section                               | What it covers                                                                                                           |
-| ------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
-| [Using the Websites](websites/)       | Acceptable use, content, third-party links, and Ace.                                                                     |
-| [Divisions](divisions/cuehire/)       | CueTA™, CueLABS™, CueHIRE™ and the media properties.                                                                     |
-| [Cueprise™ Terms](cueprise/)          | A standalone document covering the Cueprise™ website and the licensed platform behind it.                                |
-| [Apparule Terms](apparule/)           | Our body-measurement and designer marketplace app: accounts, measurement estimates, orders, payments and payouts.        |
-| [Expendit Terms](expendit/)           | Our income, expense and tax app: tax estimates, imports and AI.                                                          |
-| [Upstat Terms](upstat/)               | Our monitoring and status service: monitoring, alerts and the visitor events you send.                                   |
-| [Cuelearn™ Terms](cuelearn/)          | Our learning platform for institutions: the website and the licensed platform.                                           |
-| [MinePro™](#how-to-read-these-terms)  | Mineral titles, applications and renewals: used under your company’s agreement with MinePro Energy Inc. and these Terms. |
-| [Legal terms](legal/confidentiality/) | Intellectual property, confidentiality, liability, termination and force majeure, and the general clauses.               |
-| [Jurisdictions](jurisdictions/eu-uk/) | Your governing law and forum in Nigeria, the United States and the EU/UK.                                                |
+| Section                               | What it covers                                                                                                              |
+| ------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| [Using the Websites](websites/)       | Acceptable use, content, third-party links, and Ace.                                                                        |
+| [Divisions](divisions/cuehire/)       | CueTA™, CueLABS™, CueHIRE™ and the media properties.                                                                        |
+| [Cueprise™ Terms](cueprise/)          | A standalone document covering the Cueprise™ website and the licensed platform behind it.                                   |
+| [Apparule Terms](apparule/)           | Our body-measurement and designer marketplace app: accounts, measurement estimates, orders, payments and payouts.           |
+| [Expendit Terms](expendit/)           | Our income, expense and tax app: tax estimates, imports and AI.                                                             |
+| [Upstat Terms](upstat/)               | Our monitoring and status service: monitoring, alerts and the visitor events you send.                                      |
+| [Cuelearn™ Terms](cuelearn/)          | Our learning platform for institutions: the website and the licensed platform.                                              |
+| [MinePro™](#how-to-read-these-terms)  | Mineral titles, applications and renewals: used under your company’s agreement with MinePro and Energy Ltd and these Terms. |
+| [Legal terms](legal/confidentiality/) | Intellectual property, confidentiality, liability, termination and force majeure, and the general clauses.                  |
+| [Jurisdictions](jurisdictions/eu-uk/) | Your governing law and forum in Nigeria, the United States and the EU/UK.                                                   |
 
 ## Privacy
 
