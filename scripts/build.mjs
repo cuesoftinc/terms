@@ -217,9 +217,11 @@ function clauseOf(sentence) {
 // stripped of markdown, for the description and social-card tags. A page with
 // neither carries the site description; the home page only ever reads its
 // first paragraph, so it keeps the site description rather than borrow a
-// later paragraph's.
+// later paragraph's. An announced change stands above the opening paragraph and
+// is passed over: it is news, not what the page is about.
 function descriptionOf(markdown, home) {
   const blocks = markdown
+    .replace(/^## Change Coming [\s\S]*?(?=^## )/m, '')
     .split(/\n\s*\n/)
     .map((chunk) => chunk.trim())
     .filter(
