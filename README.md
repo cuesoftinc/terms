@@ -59,11 +59,11 @@ a point decides it:
    [Cuelearn™](cuelearn/), [Apparule](apparule/), [Expendit](expendit/) and
    [Upstat](upstat/) terms and the [Divisions](divisions/cuehire/) pages
    prevail over the rest of these Terms for their own subject.
-   **MinePro™** is used under your company’s agreement with MinePro and
-   Energy Ltd, our joint venture partner, and these Terms. Cuesoft runs the
-   software. Filing dates, fees and what AI reads from a paper are aids: check
-   them with the Mining Cadastre Office before you rely on them. MinePro™ is
-   not the Mining Cadastre Office.
+   **MinePro™** is used under your company’s agreement with MinePro and Energy
+   Ltd, our joint venture partner, and these Terms. Cuesoft Nigeria Limited
+   runs the software. Filing dates, fees and what AI reads from a paper are
+   aids: check them with the Mining Cadastre Office before you rely on them.
+   MinePro™ is not the Mining Cadastre Office.
 3. **These Terms.** This page, [Using the Websites](websites/), the
    [legal terms](legal/general/) and the [jurisdictions](jurisdictions/nigeria/).
 

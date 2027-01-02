@@ -17,6 +17,8 @@ Releases before 1.1.0 predate this file.
 ### Changed
 
 - The company name in the MinePro notice is corrected; effective 2 January 2027.
+- MinePro paragraph names the company that runs the software; effective
+  2 January 2027.
 - Payment wording updated on the front page and the EU and UK page.
 - Apparule sign-in wording updated.
 - Upstat terms carry the data processing agreement.
