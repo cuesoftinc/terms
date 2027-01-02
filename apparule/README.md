@@ -2,6 +2,17 @@
 
 **Effective date: 30 December 2026**
 
+## Change Coming on 25 January 2027
+
+We’re updating these terms on **25 January 2027**. When we settle a dispute,
+the refund may be all or part of the price. If we refund an order paid before
+that day, we refund it in full. An order cancelled after payment is always
+refunded in full. For orders paid from that day on, a full refund doesn’t
+include Paystack’s processing fee, which is added at checkout. Until that day,
+the terms on this page apply as they stand.
+
+## About These Terms
+
 These terms cover **Apparule**, the web app at **apparule.cuesoft.io** and
 the Apparule mobile app, where you capture your body measurements, keep
 them in a private vault, follow designers and commission outfits from
@@ -9,8 +20,6 @@ them. They sit alongside the general [Terms of Service](../), which they
 prevail over for anything concerning Apparule. What Apparule does with your
 data is set out in the
 [Apparule Privacy Notice](https://privacy.cuesoft.io/apparule/).
-
-## About These Terms
 
 1. **Cuesoft**, **we**, **us** and **our** mean Cuesoft Inc. and Cuesoft
    Nigeria Limited, as the [Terms of Service](../) define them. Which of them
